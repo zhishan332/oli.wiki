@@ -9,7 +9,7 @@ AccessToken的生成由服务端统一生成返回调用方使用，生成规则
 用户登出（或程序控制登出）-->上次获得的AccessToken失效
 ### 使用方法
 在http请求给Header中Authorization变量赋值AccessToken  
-Java示例：  
+Java调用示例：  
 `URLConnection con = url.openConnection();    
  con.setRequestProperty("Authorization", "dddxxxddf123213");
 `
