@@ -11,5 +11,5 @@ AccessToken的生成由服务端统一生成返回调用方使用，生成规则
 在http请求给Header中Authorization变量赋值AccessToken  
 Java示例：  
 `URLConnection con = url.openConnection();    
- con.setRequestProperty("Authorization:", "dddxxxddf123213");
+ con.setRequestProperty("Authorization", "dddxxxddf123213");
 `
