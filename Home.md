@@ -3,4 +3,5 @@
  email:64020023@qq.com  
  微信:superwangq
 
-
+我这有个问题，
+POST请求的数据也是用json传递吗？
